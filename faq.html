@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>常见问题 · 零界塔防</title>
+<meta name="description" content="零界塔防常见问题：存档位置、安装被拦截、闪退、段位与复活币规则、安装包体积与系统要求。">
+<meta name="theme-color" content="#070c16">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html">
+      <img src="assets/img/icon-192.png" alt="零界塔防图标" width="34" height="34">
+      <span class="brand-txt">
+        <span class="brand-cn">零界塔防</span>
+        <span class="brand-en">LINGJIE TD</span>
+      </span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="gameplay.html">玩法</a>
+      <a href="download.html">下载</a>
+      <a href="faq.html" aria-current="page" class="is-active">常见问题</a>
+    </nav>
+    <div class="head-right">
+      <span class="ver-chip"><i></i>Beta 2.1.1a</span>
+      <a class="btn btn--sm" href="download.html">下载游戏</a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">FAQ</p>
+      <h1>常见问题<span class="en">INSTALL · SAVE · RULES</span></h1>
+      <p class="lead">安装被拦截、存档会不会丢、段位怎么算——先在这里找，多数问题都有明确答案。</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px">
+    <div class="wrap">
+      <div class="faq">
+
+        <details open>
+          <summary>存档放在哪里？换手机能带走吗？</summary>
+          <div class="a">
+            <p>账号与进度保存在本机的 WebView 存储（localStorage）里，<b>没有云存档</b>，也不会同步到任何服务器。</p>
+            <p>所以：覆盖安装（同签名、版本号更高的安装包）不会丢；卸载重装、清除应用数据、换手机都会丢，且无法恢复。想保留进度就别清理应用数据。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>为什么安装包有 145 MB？</summary>
+          <div class="a">
+            <p>体积主要来自 S2–S5 的赛季 BGM 源文件——它们本身是带视频轨的 MP4，被直接打进了 assets。游戏本体与全部关卡数据其实很小。</p>
+            <p>后续把这些音轨转码成纯音频可以大幅缩包，但这一版没有做。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>需要联网吗？会不会偷偷上传数据？</summary>
+          <div class="a">
+            <p>不需要联网，游戏是纯单机。安装包没有声明网络权限，也没有声明存储、通讯录等任何系统权限，运行时不申请权限。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>支持 iOS 或电脑吗？</summary>
+          <div class="a">
+            <p>目前只提供 Android 安装包，没有 iOS 版本。</p>
+            <p>电脑上想试玩，可以用 Android 模拟器安装同一个 APK；游戏本身是横屏触控操作，鼠标点击也能玩。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>最低要什么系统版本？为什么只能横屏？</summary>
+          <div class="a">
+            <p>Android 7.0（API 24）及以上，targetSdk 34。屏幕方向固定为横屏（sensorLandscape，可左右翻转），竖屏不会切换布局，这是关卡画面比例决定的。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>安装时提示「禁止安装未知应用」怎么办？</summary>
+          <div class="a">
+            <p>这是 Android 对非商店来源的限制，不是安装包损坏。在提示框里选择「设置」并允许当前文件管理器安装应用，然后返回继续安装即可。</p>
+            <p>也可以在「设置 → 应用 → 特殊权限 → 安装未知应用」里手动放开对应来源。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>打开就闪退、黑屏或没有声音？</summary>
+          <div class="a">
+            <p>依次排查：系统是否 Android 7.0 以上；是否装了最新版 2.1.1a；「Android System WebView」是否为较新版本（游戏画面由 WebView 渲染）。</p>
+            <p>如果仍然异常，反馈时请附上机型、Android 版本、具体操作步骤和截图，能大幅缩短定位时间。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>怎么退出游戏？</summary>
+          <div class="a">
+            <p>主界面点「退出」或按返回键，会弹出「退出游戏」二次确认，确认后真正关闭应用而不是退到后台；局内点返回则先问「退出娱乐模式」。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>段位积分怎么算？</summary>
+          <div class="a">
+            <p>只在娱乐玩法里结算（鼠模式除外）。击败敌人、波次、胜利、攻占城堡按权重计分，<b>单局封顶 20 分</b>。</p>
+            <p>8 大段位 × 5 小级，每小级 100 分；满 4000 分之后每 100 分升 1 星，显示为「数字 + ★」。段位名跟着主塔走：箭塔 V → 追踪塔 I 这一段路。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>复活币和加分卡怎么用？</summary>
+          <div class="a">
+            <p><b>复活币</b>在失败结算页使用：保留金币与已建好的塔，回到失败前的那一波，生命 +10，每局只能用一次。</p>
+            <p><b>加分卡</b>在商城购买后点「使用」，下一局娱乐模式的段位积分 ×1.3，结算明细里单列一行，一局只生效一次。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>为什么单机游戏还要登录？</summary>
+          <div class="a">
+            <p>那是本地账号，不是服务器账号。密码加盐后经过 2000 轮 SHA-256 存在本机，用来区分多个本地存档，切换账号不会互相覆盖。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>怎么解锁新防御塔？</summary>
+          <div class="a">
+            <p>达到指定玩家等级后，用零界币在图鉴里直接解锁，不需要通行证权限。例如炮塔需要 Lv.15 加 150 零界币，磁暴塔需要 Lv.35 加 350 零界币。</p>
+          </div>
+        </details>
+
+      </div>
+
+      <div class="grid grid--2" style="margin-top:34px;max-width:900px">
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">🐞</div>
+          <h3>反馈问题时请附上</h3>
+          <p>机型与 Android 版本、游戏版本号（主界面右下角，如 Beta 2.1.1a）、复现步骤、出现问题时的截图或录屏。
+             有这些信息，多数问题能一次定位。</p>
+        </article>
+        <article class="card reveal" style="--d:80ms">
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <h3>还是装不上？</h3>
+          <p>回到下载页，核对安装包大小是否为 152,189,414 字节、SHA-256 是否一致；不一致说明文件在传输中损坏，重新下载一次即可。</p>
+          <p style="margin-top:12px"><a href="download.html">前往下载页 →</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2>问题解决了就去建塔</h2>
+        <p>Beta 2.1.1a · Android 7.0 及以上 · 横屏 · 单机运行。</p>
+        <div class="hero-actions">
+          <a class="btn btn--lg" href="download.html">下载 APK</a>
+          <a class="btn btn--lg btn--ghost" href="gameplay.html">查看玩法</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/img/icon-192.png" alt="" width="34" height="34">
+          <span class="brand-txt">
+            <span class="brand-cn">零界塔防</span>
+            <span class="brand-en">LINGJIE TD</span>
+          </span>
+        </a>
+        <p>10 章 40 关剧情战役，10 种防御塔，6 种玩法模式。单机运行，存档保存在本机。</p>
+      </div>
+      <div class="foot-col">
+        <h4>站点</h4>
+        <a href="index.html">首页</a>
+        <a href="gameplay.html">玩法</a>
+        <a href="download.html">下载</a>
+        <a href="faq.html">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h4>玩法</h4>
+        <a href="gameplay.html#chapters">章节战役</a>
+        <a href="gameplay.html#towers">防御塔</a>
+        <a href="gameplay.html#enemies">敌人</a>
+        <a href="gameplay.html#modes">六种模式</a>
+      </div>
+      <div class="foot-col">
+        <h4>版本</h4>
+        <span>版本名 2.1.1a（versionCode 6）</span>
+        <span>包名 com.lingjietafang.game</span>
+        <span>Android 7.0+ · 横屏</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 零界塔防</span>
+      <span>页面数值与游戏内一致，以 Beta 2.1.1a 构建为准</span>
+      <span class="right">BUILD 2.1.1a · VC 6</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
