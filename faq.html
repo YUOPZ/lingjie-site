@@ -29,7 +29,7 @@
       <a href="faq.html" aria-current="page" class="is-active">常见问题</a>
     </nav>
     <div class="head-right">
-      <span class="ver-chip"><i></i>Beta 2.1.1a</span>
+      <span class="ver-chip"><i></i>Beta 2.1.2a</span>
       <a class="btn btn--sm" href="download.html">下载游戏</a>
       <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
         <span></span><span></span><span></span>
@@ -69,9 +69,25 @@
         </details>
 
         <details>
-          <summary>需要联网吗？会不会偷偷上传数据？</summary>
+          <summary>启动时为什么要联网？会不会上传我的数据？</summary>
           <div class="a">
-            <p>不需要联网，游戏是纯单机。安装包没有声明网络权限，也没有声明存储、通讯录等任何系统权限，运行时不申请权限。</p>
+            <p>2.1.2a 起，启动时会向官网拉取一份很小的版本清单（几百字节的 JSON），用来判断有没有新版本、当前版本还能不能继续玩。拉不到就进不了游戏，这是强制的联网校验。</p>
+            <p>安装包只声明了「网络」一项权限，没有存储、通讯录、位置等权限；上传的只有版本校验请求本身，账号与存档仍然只存在本机。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>提示「发现新版本」进不去，怎么办？</summary>
+          <div class="a">
+            <p>点「前往下载」会跳到浏览器打开最新安装包，装完覆盖安装即可，账号与进度都保留。版本门槛由服务器端配置，旧版本不能跳过。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>明明有网，却提示「无法连接网络」？</summary>
+          <div class="a">
+            <p>校验地址托管在 GitHub Pages，部分网络访问它并不稳定。可以先点「重试」，或者切换 Wi-Fi / 移动数据再试。</p>
+            <p>如果多次重试都失败，说明当前网络确实连不上校验服务器——这是强制联网校验的代价，换网络或等一会儿再试。</p>
           </div>
         </details>
 
@@ -101,7 +117,7 @@
         <details>
           <summary>打开就闪退、黑屏或没有声音？</summary>
           <div class="a">
-            <p>依次排查：系统是否 Android 7.0 以上；是否装了最新版 2.1.1a；「Android System WebView」是否为较新版本（游戏画面由 WebView 渲染）。</p>
+            <p>依次排查：系统是否 Android 7.0 以上；是否装了最新版 2.1.2a；「Android System WebView」是否为较新版本（游戏画面由 WebView 渲染）。</p>
             <p>如果仍然异常，反馈时请附上机型、Android 版本、具体操作步骤和截图，能大幅缩短定位时间。</p>
           </div>
         </details>
@@ -149,13 +165,13 @@
         <article class="card reveal">
           <div class="card-icon" aria-hidden="true">🐞</div>
           <h3>反馈问题时请附上</h3>
-          <p>机型与 Android 版本、游戏版本号（主界面右下角，如 Beta 2.1.1a）、复现步骤、出现问题时的截图或录屏。
+          <p>机型与 Android 版本、游戏版本号（主界面右下角，如 Beta 2.1.2a）、复现步骤、出现问题时的截图或录屏。
              有这些信息，多数问题能一次定位。</p>
         </article>
         <article class="card reveal" style="--d:80ms">
           <div class="card-icon" aria-hidden="true">📦</div>
           <h3>还是装不上？</h3>
-          <p>回到下载页，核对安装包大小是否为 152,189,414 字节、SHA-256 是否一致；不一致说明文件在传输中损坏，重新下载一次即可。</p>
+          <p>回到下载页，核对安装包大小是否为 152,193,577 字节、SHA-256 是否一致；不一致说明文件在传输中损坏，重新下载一次即可。</p>
           <p style="margin-top:12px"><a href="download.html">前往下载页 →</a></p>
         </article>
       </div>
@@ -166,7 +182,7 @@
     <div class="wrap">
       <div class="cta reveal">
         <h2>问题解决了就去建塔</h2>
-        <p>Beta 2.1.1a · Android 7.0 及以上 · 横屏 · 单机运行。</p>
+        <p>Beta 2.1.2a · Android 7.0 及以上 · 横屏 · 启动需联网校验。</p>
         <div class="hero-actions">
           <a class="btn btn--lg" href="download.html">下载 APK</a>
           <a class="btn btn--lg btn--ghost" href="gameplay.html">查看玩法</a>
@@ -188,7 +204,7 @@
             <span class="brand-en">LINGJIE TD</span>
           </span>
         </a>
-        <p>10 章 40 关剧情战役，10 种防御塔，6 种玩法模式。单机运行，存档保存在本机。</p>
+        <p>10 章 40 关剧情战役，10 种防御塔，6 种玩法模式。存档保存在本机，启动时联网校验版本。</p>
       </div>
       <div class="foot-col">
         <h4>站点</h4>
@@ -206,15 +222,15 @@
       </div>
       <div class="foot-col">
         <h4>版本</h4>
-        <span>版本名 2.1.1a（versionCode 6）</span>
+        <span>版本名 2.1.2a（versionCode 7）</span>
         <span>包名 com.lingjietafang.game</span>
         <span>Android 7.0+ · 横屏</span>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year">2026</span> 零界塔防</span>
-      <span>页面数值与游戏内一致，以 Beta 2.1.1a 构建为准</span>
-      <span class="right">BUILD 2.1.1a · VC 6</span>
+      <span>页面数值与游戏内一致，以 Beta 2.1.2a 构建为准</span>
+      <span class="right">BUILD 2.1.2a · VC 7</span>
     </div>
   </div>
 </footer>
