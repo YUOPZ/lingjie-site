@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>常见问题 · 零界塔防</title>
-<meta name="description" content="零界塔防常见问题：存档位置、安装被拦截、闪退、段位与复活币规则、安装包体积与系统要求。">
+<meta name="description" content="零界塔防常见问题：存档位置、安装被拦截、闪退、段位与复活币规则、系统要求。">
 <meta name="theme-color" content="#070c16">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/icon-192.png">
@@ -29,7 +29,7 @@
       <a href="faq.html" aria-current="page" class="is-active">常见问题</a>
     </nav>
     <div class="head-right">
-      <span class="ver-chip"><i></i>Beta 2.1.2a</span>
+      <span class="ver-chip"><i></i>Beta 2.1.4a</span>
       <a class="btn btn--sm" href="download.html">下载游戏</a>
       <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
         <span></span><span></span><span></span>
@@ -61,17 +61,9 @@
         </details>
 
         <details>
-          <summary>为什么安装包有 145 MB？</summary>
-          <div class="a">
-            <p>体积主要来自 S2–S5 的赛季 BGM 源文件——它们本身是带视频轨的 MP4，被直接打进了 assets。游戏本体与全部关卡数据其实很小。</p>
-            <p>后续把这些音轨转码成纯音频可以大幅缩包，但这一版没有做。</p>
-          </div>
-        </details>
-
-        <details>
           <summary>启动时为什么要联网？会不会上传我的数据？</summary>
           <div class="a">
-            <p>2.1.2a 起，启动时会向官网拉取一份很小的版本清单（几百字节的 JSON），用来判断有没有新版本、当前版本还能不能继续玩。拉不到就进不了游戏，这是强制的联网校验。</p>
+            <p>启动时会向官网拉取一份很小的版本清单（几百字节的 JSON），用来判断有没有新版本、当前版本还能不能继续玩。拉不到就进不了游戏，这是强制的联网校验。</p>
             <p>安装包只声明了「网络」一项权限，没有存储、通讯录、位置等权限；上传的只有版本校验请求本身，账号与存档仍然只存在本机。</p>
           </div>
         </details>
@@ -117,7 +109,7 @@
         <details>
           <summary>打开就闪退、黑屏或没有声音？</summary>
           <div class="a">
-            <p>依次排查：系统是否 Android 7.0 以上；是否装了最新版 2.1.2a；「Android System WebView」是否为较新版本（游戏画面由 WebView 渲染）。</p>
+            <p>依次排查：系统是否 Android 7.0 以上；是否装了最新版 2.1.4a；「Android System WebView」是否为较新版本（游戏画面由 WebView 渲染）。</p>
             <p>如果仍然异常，反馈时请附上机型、Android 版本、具体操作步骤和截图，能大幅缩短定位时间。</p>
           </div>
         </details>
@@ -165,13 +157,13 @@
         <article class="card reveal">
           <div class="card-icon" aria-hidden="true">🐞</div>
           <h3>反馈问题时请附上</h3>
-          <p>机型与 Android 版本、游戏版本号（主界面右下角，如 Beta 2.1.2a）、复现步骤、出现问题时的截图或录屏。
+          <p>机型与 Android 版本、游戏版本号（主界面右下角，如 Beta 2.1.4a）、复现步骤、出现问题时的截图或录屏。
              有这些信息，多数问题能一次定位。</p>
         </article>
         <article class="card reveal" style="--d:80ms">
           <div class="card-icon" aria-hidden="true">📦</div>
           <h3>还是装不上？</h3>
-          <p>回到下载页，核对安装包大小是否为 152,193,577 字节、SHA-256 是否一致；不一致说明文件在传输中损坏，重新下载一次即可。</p>
+          <p>回到下载页，核对 SHA-256 是否一致；不一致说明文件在传输中损坏，重新下载一次即可。</p>
           <p style="margin-top:12px"><a href="download.html">前往下载页 →</a></p>
         </article>
       </div>
@@ -182,7 +174,7 @@
     <div class="wrap">
       <div class="cta reveal">
         <h2>问题解决了就去建塔</h2>
-        <p>Beta 2.1.2a · Android 7.0 及以上 · 横屏 · 启动需联网校验。</p>
+        <p>Beta 2.1.4a · Android 7.0 及以上 · 横屏 · 启动需联网校验。</p>
         <div class="hero-actions">
           <a class="btn btn--lg" href="download.html">下载 APK</a>
           <a class="btn btn--lg btn--ghost" href="gameplay.html">查看玩法</a>
@@ -222,15 +214,15 @@
       </div>
       <div class="foot-col">
         <h4>版本</h4>
-        <span>版本名 2.1.2a（versionCode 7）</span>
+        <span>版本名 2.1.4a（versionCode 9）</span>
         <span>包名 com.lingjietafang.game</span>
         <span>Android 7.0+ · 横屏</span>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year">2026</span> 零界塔防</span>
-      <span>页面数值与游戏内一致，以 Beta 2.1.2a 构建为准</span>
-      <span class="right">BUILD 2.1.2a · VC 7</span>
+      <span>页面数值与游戏内一致，以 Beta 2.1.4a 构建为准</span>
+      <span class="right">BUILD 2.1.4a · VC 9</span>
     </div>
   </div>
 </footer>

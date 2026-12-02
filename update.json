@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 7,
-  "minVersionCode": 7,
-  "latestVersionName": "2.1.2a",
-  "apkUrl": "https://github.com/YUOPZ/lingjie-site/releases/download/v2.1.2a/lingjie-2.1.2a.apk",
-  "notes": "本版新增启动联网校验与版本更新检测：无网络时无法进入游戏。"
+  "latestVersionCode": 9,
+  "minVersionCode": 9,
+  "latestVersionName": "2.1.4a",
+  "apkUrl": "https://github.com/YUOPZ/lingjie-site/releases/download/v2.1.4a/lingjie-2.1.4a.apk",
+  "notes": "修复启动校验：多源并发、压缩兜底、BOM 解析。"
 }
