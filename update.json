@@ -1,6 +1,6 @@
-{
+﻿{
   "latestVersionCode": 9,
-  "minVersionCode": 9,
+  "minVersionCode": 99,
   "latestVersionName": "2.1.4a",
   "apkUrl": "https://github.com/YUOPZ/lingjie-site/releases/download/v2.1.4a/lingjie-2.1.4a.apk",
   "notes": "修复启动校验：多源并发、压缩兜底、BOM 解析。"
