@@ -1,7 +1,7 @@
-﻿{
-  "latestVersionCode": 9,
-  "minVersionCode": 9,
-  "latestVersionName": "2.1.4a",
-  "apkUrl": "https://github.com/YUOPZ/lingjie-site/releases/download/v2.1.4a/lingjie-2.1.4a.apk",
-  "notes": "修复启动校验：多源并发、压缩兜底、BOM 解析。"
+{
+  "latestVersionCode": 11,
+  "minVersionCode": 11,
+  "latestVersionName": "2.2.0",
+  "apkUrl": "https://github.com/YUOPZ/lingjie-site/releases/download/v2.2.0/lingjie-2.2.0.apk",
+  "notes": "活动系统上线，修复加分卡结算、塔解锁权限改为章节开放。"
 }

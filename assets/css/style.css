@@ -1345,3 +1345,7 @@ h2 {
   }
   .code-box .copy { top: 6px; right: 6px; padding: 4px 8px; font-size: 11px; }
 }
+
+/* 塔图标改用真实模型 */
+.tower-glyph img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
